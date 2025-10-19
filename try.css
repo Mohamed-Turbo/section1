@@ -1,0 +1,78 @@
+/* a:visited{
+    color: red;
+}
+a:active{
+    color: yellow;
+}
+.try{
+    transition: transform 2s;
+    transform: translate();
+}*/
+.div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.div1{
+    width: 100px;
+    height: 100px;
+    border-radius: 30px;
+    background-color: blueviolet;
+    /* transition: width 2s cubic-bezier( 0.01, 0.92, 0.98, 0.03 ), background-color 2s ease-in; */
+    animation: animation1 2s infinite; 
+}
+@keyframes animation1 { 
+    0% { 
+        transform: scale(1) translateY(0);
+        opacity: 1;
+    } 
+    50% { 
+        transform: scale(1.2) translateY(-20px);
+        opacity: 0.5;
+    } 
+    100% { 
+        transform: scale(1) translateY(0);
+        opacity: 1;
+    } 
+} 
+.div1:hover{
+    width: 100%;
+    background-color: yellow;
+}
+
+/*.div2{
+    width: 100px;
+    height: 20px;
+} */
+/* .div2:first-child{
+    background-color: aqua;
+}
+.div2:first-of-type{
+    background-color: blue;
+} */
+/* .div2:nth-child(3){
+    background-color: blueviolet;
+}
+.div2:lang(en){
+
+} */
+/* .try{
+
+}
+.try::after{
+    content: "";
+} */
+
+/* .ul1 > li{
+    background-color: blueviolet;
+} 
+a:visited{
+    color: red;
+}
+
+.class1{
+    color: red;
+    background-color: aqua;
+    border-radius: 50%;
+} */
